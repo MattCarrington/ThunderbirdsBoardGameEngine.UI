@@ -6,14 +6,13 @@
   <Folder Name="/tests/EndToEnd/">
     <Project Path="tests/EndToEnd/ThunderbirdsBoardGameEngine.PlaywrightTests/ThunderbirdsBoardGameEngine.PlaywrightTests.csproj" />
   </Folder>
-  <Folder Name="/tests/Ui/" />
-  <Folder Name="/tests/Ui/ComponentTests/">
-    <Project Path="tests/Ui/ComponentTests/ThunderbirdsBoardGameEngine.UI.ComponentTests/ThunderbirdsBoardGameEngine.UI.ComponentTests.csproj" />
+  <Folder Name="/tests/ComponentTests/">
+    <Project Path="tests/ComponentTests/ThunderbirdsBoardGameEngine.UI.ComponentTests/ThunderbirdsBoardGameEngine.UI.ComponentTests.csproj" />
   </Folder>
-  <Folder Name="/tests/Ui/IntegrationTests/">
-    <Project Path="tests/Ui/IntegrationTests/ThunderbirdsBoardGameEngine.UI.IntegrationTests/ThunderbirdsBoardGameEngine.UI.IntegrationTests.csproj" />
+  <Folder Name="/tests/IntegrationTests/">
+    <Project Path="tests/IntegrationTests/ThunderbirdsBoardGameEngine.UI.IntegrationTests/ThunderbirdsBoardGameEngine.UI.IntegrationTests.csproj" />
   </Folder>
-  <Folder Name="/tests/Ui/UnitTests/">
-    <Project Path="tests/Ui/UnitTests/ThunderbirdsBoardGameEngine.UI.UnitTests/ThunderbirdsBoardGameEngine.UI.UnitTests.csproj" />
+  <Folder Name="/tests/UnitTests/">
+    <Project Path="tests/UnitTests/ThunderbirdsBoardGameEngine.UI.UnitTests/ThunderbirdsBoardGameEngine.UI.UnitTests.csproj" />
   </Folder>
 </Solution>
