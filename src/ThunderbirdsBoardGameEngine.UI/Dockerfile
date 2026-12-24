@@ -7,7 +7,7 @@ COPY src/ ./src/
 
 RUN --mount=type=secret,id=github_packages_token,required=true \
     NuGetPackageSourceCredentials_GitHub="Username=${GITHUB_PACKAGES_USERNAME};Password=$(cat /run/secrets/github_packages_token);ValidAuthenticationTypes=Basic" \
-    dotnet publish src/Ui/ThunderbirdsBoardGameEngine.UI/ThunderbirdsBoardGameEngine.UI.csproj \
+    dotnet publish src/ThunderbirdsBoardGameEngine.UI/ThunderbirdsBoardGameEngine.UI.csproj \
       -c Release -o /out/ui
 
 FROM nginx:1.31.11 AS final
