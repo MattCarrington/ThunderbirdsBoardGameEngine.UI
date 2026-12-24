@@ -1,7 +1,6 @@
 <Solution>
-  <Folder Name="/src/" />
-  <Folder Name="/src/Ui/">
-    <Project Path="src/Ui/ThunderbirdsBoardGameEngine.UI/ThunderbirdsBoardGameEngine.UI.csproj" />
+  <Folder Name="/src/" >
+    <Project Path="src/ThunderbirdsBoardGameEngine.UI/ThunderbirdsBoardGameEngine.UI.csproj" />
   </Folder>
   <Folder Name="/tests/" />
   <Folder Name="/tests/EndToEnd/">
